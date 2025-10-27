@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Agni Sukta",
+    "reference": "Rigveda 1.1.1",
+    "sanskrit": "अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम्। होतारं रत्नधातमम्॥",
+    "sanskrit_syllables": "अ - ग्नि - मी - ळे | पु - रो - हि - तं | यज्ञ - स्य | दे - व - मृ - त्वि - जं | हो - ता - रं | रत्न - धा - त - मम्",
+    "hindi": "मैं अग्नि का, जो यज्ञ का पुरोहित, देवता, ऋत्विज् और श्रेष्ठ निधि देने वाला है, आह्वान करता हूँ।",
+    "english": "I praise Agni, the priest, the divine ministrant of sacrifice, the bestower of treasure."
+  },
+  {
+    "title": "Apah Suktam",
+    "reference": "Rigveda 10.9.1",
+    "sanskrit": "आपो हि ष्ठा मयोभुवस्ता न ऊर्जे दधातन। महे रणाय चक्षसे॥",
+    "sanskrit_syllables": "आ - पो | हि | ष्ठा | म - यो - भू - व - स्था | न | ऊ - र् - जे | द - धा - त - न | म - हे | र - णा - य | च - क्ष - से",
+    "hindi": "हे जल! आप आनंददायक और जीवनदायिनी हैं, हमें ऊर्जा प्रदान करें और हमें महान आनंद प्राप्त करने दें।",
+    "english": "Since, waters, you are the sources of happiness, grant us abundance and great, delightful perception."
+  },
+  {
+    "title": "Dharma Path",
+    "reference": "Rigveda 10.57.1",
+    "sanskrit": "मा प्र गाम पथो वयम्।",
+    "sanskrit_syllables": "मा | प्र | गा - म | प - थो | व - य - म्",
+    "hindi": "हम (सही) पथ से न भटकें।",
+    "english": "Let us not leave the (right) path."
+  },
+  {
+    "title": "Aano Bhadrah Krtavo",
+    "reference": "Rigveda 1.89.1",
+    "sanskrit": "आ नो भद्राः क्रतवो यन्तु विश्वतः।",
+    "sanskrit_syllables": "आ | नो | भ - द्रा - ः | क्र - त - व - ओ | य - न्तु | वि - श्व - तः",
+    "hindi": "आ नो भद्राः क्रतवो यन्तु विश्वतः।",
+    "english": "Let noble thoughts come to us from every side."
+  },
+  {
+    "title": "Gayatri Mantra",
+    "reference": "Rigveda 3.62.10",
+    "sanskrit": "ॐ भूर्भुवः स्वः। तत्सवितुर्वरेण्यं। भर्गो देवस्य धीमहि। धियो यो नः प्रचोदयात्॥",
+    "sanskrit_syllables": "ॐ | भू - र् - भु - वः | स्वः | तत् - स - वि - तु - र् - व - रे - ण्यं | भ - र्गो | दे - व - स्य | धी - म - हि | धी - य - ओ | यो | नः | प्र - चो - द - या - त्",
+    "hindi": "हम उस दिव्य सविता के श्रेष्ठ तेज का ध्यान करते हैं, जो हमारी बुद्धि को प्रेरणा दे।",
+    "english": "We meditate on the adorable radiance of Savitar, may he inspire our thoughts."
+  },
+  {
+    "title": "Gananam Tva Ganapatim",
+    "reference": "Rigveda 2.23.1",
+    "sanskrit": "गणानां त्वा गणपतिं हवामहे।",
+    "sanskrit_syllables": "ग - णा - ना - म् | त्वा | ग - ण - प - ति - म् | हा - वा - म - हे",
+    "hindi": "गणपति भगवान् को प्रणाम है।",
+    "english": "We bow to Lord Ganesha."
+  },
+  {
+    "title": "Purusha Suktam",
+    "reference": "Rigveda 10.90.1",
+    "sanskrit": "सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात्।",
+    "sanskrit_syllables": "स - ह - स्र - शीर् - षा | पु - रु - षः | स - ह - स्र - आ - क्षः | स - ह - स्र - पा - त्",
+    "hindi": "पुरुष के हजार सिर हैं, हजार आंखें हैं, हजार पैर हैं।",
+    "english": "Puruṣa has thousand heads, thousand eyes, and thousand feet."
+  },
+  {
+    "title": "Ekam Sat",
+    "reference": "Rigveda 1.164.46",
+    "sanskrit": "एकं सद्विप्रा बहुधा वदन्ति।",
+    "sanskrit_syllables": "ए - कं | स - द् - वि - प्रा | ब - हु - धा | व - द - न्ति",
+    "hindi": "एक सत्य है, जिसे ज्ञानी लोग अनेक रूपों में कहते हैं।",
+    "english": "The truth is one, wise people describe it in many ways."
+  },
+  {
+    "title": "Swasti Vachana",
+    "reference": "Rigveda 7.35.1",
+    "sanskrit": "स्वस्तिप्रजाभ्यः परिपालयन्तां न्यायेन मार्गेण महीं महीशाः।",
+    "sanskrit_syllables": "स्व - सि - प्र - जा - भ्यः | प - रि - पा - ल - य - न्तां | न्याये - न | मा - र्गे - ण | म - हीं | म - ही - शा - ः",
+    "hindi": "सभी लोगों की भलाई शक्तिशाली नेताओं द्वारा कानून और न्याय के साथ हो।",
+    "english": "May the well-being of all people be protected by those who rule lawfully and justly."
+  },
+  {
+    "title": "Swasti Pantha",
+    "reference": "Rigveda 5.51.15",
+    "sanskrit": "स्वस्ति पन्थामनु चरेम सूर्याचन्द्रमसाविव। पुनर्ददताघ्नता जानता सं गमेमहि॥",
+    "sanskrit_syllables": "स्व - सि | प - न्था - म - नु | च - रे - म | सू - र्या - च - ण्द्र - म - सा - वि - व | पु - न - र् - द - द - ता - घ्न - ता | जा - न - ता | सं | ग - मे - म - हि",
+    "hindi": "हम सूर्य और चन्द्रमा की भांति शुभ मार्ग पर चलें। हम बार-बार देने वाले, अहिंसक और ज्ञानी लोगों के साथ संग करें।",
+    "english": "May we walk the path of well-being and prosperity like the sun and moon. May we associate repeatedly with charitable, nonviolent, and wise people."
+  }
+]
